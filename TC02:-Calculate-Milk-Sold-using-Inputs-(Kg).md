@@ -1,39 +1,65 @@
-**Summary:** Using FarmBuild Nutrient Calculator calculate Milk Sold based on inputs (Kg)
+**Summary:** Using FarmBuild Nutrient Calculator calculate Milk Sold based on inputs(Kg)
 
 **Environment:** QA Test environment, Existing calculator environment
 
-**Description:** The user is able to calculate milk sold nutrient summaries using the 'Farm Build Nutrient Calculator' based on the Kg of fat and protein values of total milk sold (L) in a given year.
+**Description:** The user is able to calculate milk sold nutrient summaries using the 'Farm Build Nutrient Calculator' based on the percentage of fat and protein values of total milk sold (L) in a given year.
 
 **Pre-Condition:**
 
 **Steps to Complete:**
 
-1. User enters input values into 'Nutrient of Milk Sold (Kg)' component of the calculator and clicks 'Calculate' button
+_**Step 1-**_ Enter input value for Milk Sold Per Year (L) = 10,000. Click "Calculate by kg" button
 
-* Milk Sold Per Year (L) - 10,000
-* Milk Protein (Kg) - 1000
-* Milk Fat (Kg) - 9000
+_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
 
-**Expected Result:**
 
-1. Nutrient of Milk Sold (%) component of calculator is populated
+_**Step 2-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (kg) = 4. Click "Calculate by kg" button
 
-* Milk Sold Per Year (L) - 10,000
-* Milk Protein (%) - 10
-* Milk Fat (%) - 90
+_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
 
-2. Summary component of calculator is populated
 
-* Milk Sold Per Year (L) - 10,000
-* Milk Protein (Kg) - 1000
-* Milk Protein (%) - 10
-* Milk Fat (Kg) - 9000
-* Milk Fat (%) - 9000
-* Nitrogen (Kg) - 158
-* Nigrogen (%) - 1.58
-* Phosphorus (Kg): 105
-* Phosphorus (%): 1.05
-* Potassium (Kg): 14
+_**Step 3-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (kg) = 4 and Milk Fat (kg) = 3.5. Click "Calculate by kg" button
+
+_**Expected Result:**_
+
+1- Summary component of calculator is populated
+
+* Milk Sold Per Year (L): 100000.00
+* Milk Protein (Kg): 400.00
+* Milk Protein (%): 4
+* Milk Fat (Kg): 350.00
+* Milk Fat (%): 3.50
+* Nitrogen (Kg): 63.19
+* Nitrogen (%): 0.63
+* Phosphorus (Kg): 9.14
+* Phosphorus (%): 0.09
+* Potassium (Kg): 14.00
 * Potassium (%): 0.14
-* Sulphur (Kg): 6
+* Sulphur (Kg): 6.00
 * Sulphur (%): 0.06
+
+_**Step 4 -**_ Enter input value for Milk Sold Per Year (L) = -10,000 and Milk Protein (kg) = 4 and Milk Fat (kg) = 3.5. Click "Calculate by kg" button
+
+_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
+
+
+_**Step 5-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (kg) = -4 and Milk Fat (kg) = 3.5. Click "Calculate by kg" button
+
+_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
+
+_**Step 6-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (kg) = 4 and Milk Fat (kg) = -3.5. Click "Calculate by kg" button
+
+_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
+
+
+_**Step 7-**_ Enter input value for Milk Sold Per Year (L) = ABC and Milk Protein (kg) = 4 and Milk Fat (kg) = 3.5. Click "Calculate by kg" button
+
+_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
+
+_**Step 8-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (kg) = *&^ and Milk Fat (kg) = -3.5. Click "Calculate by kg" button
+
+_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
+
+_**Step 9-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (kg) = 4 and Milk Fat (kg) = -3.55555. Click "Calculate by kg" button
+
+_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules

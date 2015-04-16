@@ -25,29 +25,29 @@ _**Expected Result:**_
 1- Summary component of calculator is populated
 
 * Milk Sold Per Year (L): 100000.00
-* Milk Protein (Kg): 400.00
-* Milk Protein (%): 4
-* Milk Fat (Kg): 350.00
-* Milk Fat (%): 3.50
-* Nitrogen (Kg): 63.19
-* Nitrogen (%): 0.63
-* Phosphorus (Kg): 9.14
-* Phosphorus (%): 0.09
+* Milk Protein (Kg): 4.00
+* Milk Protein (%): 0.04
+* Milk Fat (Kg): 3.50
+* Milk Fat (%): 0.03
+* Nitrogen (Kg): 0.63
+* Nitrogen (%): 0.01
+* Phosphorus (Kg): 5.29
+* Phosphorus (%): 0.05
 * Potassium (Kg): 14.00
 * Potassium (%): 0.14
 * Sulphur (Kg): 6.00
 * Sulphur (%): 0.06
 
-_**Step 4 -**_ Enter input value for Milk Sold Per Year (L) = -10,000 and Milk Protein (kg) = 4 and Milk Fat (kg) = 3.5. Click "Calculate by kg" button
+_**Step 4 -**_ Enter input value for Milk Sold Per Year (L) = -10000 and Milk Protein (kg) = 4 and Milk Fat (kg) = 3.5. Click "Calculate by kg" button
 
 _**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
 
 
-_**Step 5-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (kg) = -4 and Milk Fat (kg) = 3.5. Click "Calculate by kg" button
+_**Step 5-**_ Enter input value for Milk Sold Per Year (L) = 10000 and Milk Protein (kg) = -4 and Milk Fat (kg) = 3.5. Click "Calculate by kg" button
 
 _**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
 
-_**Step 6-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (kg) = 4 and Milk Fat (kg) = -3.5. Click "Calculate by kg" button
+_**Step 6-**_ Enter input value for Milk Sold Per Year (L) = 10000 and Milk Protein (kg) = 4 and Milk Fat (kg) = -3.5. Click "Calculate by kg" button
 
 _**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
 
@@ -60,6 +60,10 @@ _**Step 8-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Pro
 
 _**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
 
-_**Step 9-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (kg) = 4 and Milk Fat (kg) = -3.55555. Click "Calculate by kg" button
+_**Step 9-**_ Enter input value for Milk Sold Per Year (L) = 10000 and Milk Protein (kg) = 4 and Milk Fat (kg) = -3.55555. Click "Calculate by kg" button
+
+_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
+
+_**Step 10-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (kg) = 4 and Milk Fat (kg) = -3.5. Click "Calculate by kg" button
 
 _**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules

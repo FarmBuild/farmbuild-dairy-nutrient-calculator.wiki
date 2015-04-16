@@ -8,17 +8,17 @@
 
 **Steps to Complete:**
 
-_**Step 1-**_ Enter input value for Milk Sold Per Year (L) = 10,000. Click "Calculate by percentage" button
+_**Step 1-**_ Enter input value for Milk Sold Per Year (L) = 10000. Click "Calculate by percentage" button
 
 _**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
 
 
-_**Step 2-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (%) = 4. Click "Calculate by percentage" button
+_**Step 2-**_ Enter input value for Milk Sold Per Year (L) = 10000 and Milk Protein (%) = 4. Click "Calculate by percentage" button
 
 _**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
 
 
-_**Step 3-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (%) = 4 and Milk Fat (%) = 3.5. Click "Calculate by percentage" button
+_**Step 3-**_ Enter input value for Milk Sold Per Year (L) = 10000 and Milk Protein (%) = 4 and Milk Fat (%) = 3.5. Click "Calculate by percentage" button
 
 _**Expected Result:**_
 
@@ -38,16 +38,16 @@ _**Expected Result:**_
 * Sulphur (Kg): 6.00
 * Sulphur (%): 0.06
 
-_**Step 4 -**_ Enter input value for Milk Sold Per Year (L) = -10,000 and Milk Protein (%) = 4 and Milk Fat (%) = 3.5. Click "Calculate by percentage" button
+_**Step 4 -**_ Enter input value for Milk Sold Per Year (L) = -10000 and Milk Protein (%) = 4 and Milk Fat (%) = 3.5. Click "Calculate by percentage" button
 
 _**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
 
 
-_**Step 5-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (%) = -4 and Milk Fat (%) = 3.5. Click "Calculate by percentage" button
+_**Step 5-**_ Enter input value for Milk Sold Per Year (L) = 10000 and Milk Protein (%) = -4 and Milk Fat (%) = 3.5. Click "Calculate by percentage" button
 
 _**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
 
-_**Step 6-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (%) = 4 and Milk Fat (%) = -3.5. Click "Calculate by percentage" button
+_**Step 6-**_ Enter input value for Milk Sold Per Year (L) = 10000 and Milk Protein (%) = 4 and Milk Fat (%) = -3.5. Click "Calculate by percentage" button
 
 _**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
 
@@ -56,10 +56,14 @@ _**Step 7-**_ Enter input value for Milk Sold Per Year (L) = ABC and Milk Protei
 
 _**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
 
-_**Step 8-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (%) = *&^ and Milk Fat (%) = -3.5. Click "Calculate by percentage" button
+_**Step 8-**_ Enter input value for Milk Sold Per Year (L) = 10000 and Milk Protein (%) = *&^ and Milk Fat (%) = -3.5. Click "Calculate by percentage" button
 
 _**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
 
-_**Step 9-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (%) = 4 and Milk Fat (%) = -3.55555. Click "Calculate by percentage" button
+_**Step 9-**_ Enter input value for Milk Sold Per Year (L) = 10000 and Milk Protein (%) = 4 and Milk Fat (%) = -3.55555. Click "Calculate by percentage" button
+
+_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
+
+_**Step 10-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (%) = 4 and Milk Fat (%) = -3.5. Click "Calculate by percentage" button
 
 _**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules

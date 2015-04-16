@@ -8,19 +8,19 @@
 
 **Steps to Complete:**
 
-1. Enter input value for Milk Sold Per Year (L) = 10,000. Click "Calculate by kg" button
+1- Enter input value for Milk Sold Per Year (L) = 10,000. Click "Calculate by kg" button
 
 _**Expected Result:**_ Summary not updated
 
 
-2. Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (%) - 10. Click "Calculate by kg" button
+2- Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (%) - 10. Click "Calculate by kg" button
 
 _**Expected Result:**_ Summary not updated
 
 
-3. Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (%) - 10 and Milk Fat (%) - 90. Click "Calculate by kg" button
+3- Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (%) - 10 and Milk Fat (%) - 90. Click "Calculate by kg" button
 
-_**Expected Result: **_
+_**Expected Result:**_
 
 1. Nutrient of Milk Sold (Kg) component of calculator is populated
 

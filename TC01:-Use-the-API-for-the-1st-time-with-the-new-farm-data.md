@@ -25,3 +25,9 @@ Date Created: 30/03/2015
 Area: 28.09
 
 Date Last Updated: 30/03/2015
+
+_**Step 2:**_ Export Farm data
+
+_**Expected Result:**_
+
+JSON content successfully exported containing the data from the original Susan's Farm upload

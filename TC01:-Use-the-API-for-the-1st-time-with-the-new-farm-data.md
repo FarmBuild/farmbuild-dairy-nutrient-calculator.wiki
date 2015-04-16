@@ -15,6 +15,7 @@ JSON file exists containing Susan's Farm data
 _**Step 1:**_ Upload JSON file
 
 _**Expected Result:**_
+
 Summary Panel updated with:
 
 Farm Name: Susan's Farm

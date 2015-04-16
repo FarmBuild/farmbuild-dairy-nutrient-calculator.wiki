@@ -24,7 +24,7 @@ _**Expected Result:**_
 
 1- Summary component of calculator is populated
 
-* Milk Sold Per Year (L): 100000.00
+* Milk Sold Per Year (L): 10000.00
 * Milk Protein (Kg): 400.00
 * Milk Protein (%): 4
 * Milk Fat (Kg): 350.00

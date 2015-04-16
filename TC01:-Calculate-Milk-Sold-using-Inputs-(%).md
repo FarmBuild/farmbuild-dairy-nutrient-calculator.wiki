@@ -50,3 +50,16 @@ _**Expected Result:**_ Summary updated with "undefined" message and link to API 
 _**Step 6-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (%) = 4 and Milk Fat (%) = -3.5. Click "Calculate by kg" button
 
 _**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
+
+
+_**Step 7-**_ Enter input value for Milk Sold Per Year (L) = ABC and Milk Protein (%) = 4 and Milk Fat (%) = 3.5. Click "Calculate by kg" button
+
+_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
+
+_**Step 8-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (%) = *&^ and Milk Fat (%) = -3.5. Click "Calculate by kg" button
+
+_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
+
+_**Step 9-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (%) = 4 and Milk Fat (%) = -3.55555. Click "Calculate by kg" button
+
+_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules

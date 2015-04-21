@@ -61,7 +61,9 @@ _**Step 4 -**_ Select "Heavy adult cattle" type from Type dropdown, enter "-1" f
 _**Expected Result:**_ API response is "undefined" and an error message is shown with a link to API containing rules.
 
 _**Step 5-**_ Add new cow type, by providing name = "$Test" and Weight = 100 and hitting "Add Type" button.
+
 _**Expected Result:**_ API response is "undefined" and an error message is shown with a link to API containing rules.
 
 _**Step 6-**_ Add new cow type, by providing name = "Test" and Weight = -100 and hitting "Add Type" button.
+
 _**Expected Result:**_ API response is "undefined" and an error message is shown with a link to API containing rules.

@@ -24,8 +24,7 @@ and Bobby Calves).
 * Legume – Whole Farm average legume percentage (%) the percentage of pasture legumes growing
 of the farm.
 
-![Flow chart](https://www.lucidchart.com/publicSegments/view/55270110-c748-49ca-84eb-3b5c0a00ce7d/image.jpeg)
-
+![Nutrient Whole Farm Balance](http://accounting4nutrients.com.au/image.aspx?width=&height=&filename=whole_farm_input_output.JPG)
 ***
 
 #Farm Build Whole Farm Dairy Nutrient Calculator Sources
@@ -39,5 +38,4 @@ As part of the FarmWeb (www.depi.vic.gov.au/agriculture-and-food/dairy/farmweb-2
 * Dr Sirajul Islam, Research Scientist (ICT), Agriculture Research, DEDJTR, Bendigo.  Victoria.
 * Spatial Vision Consulting
 A guide on how to interpret and present the outputs from the calculator is linked below.
-
 

@@ -8,62 +8,60 @@
 
 **Steps to Complete:**
 
-_**Step 1-**_ Enter input value for Milk Sold Per Year (L) = 10,000. Click "Calculate by kg" button
+_**Step 1-**_ Select "Heavy adult cattle" type from Type dropdown, enter 12 for Number of Cows and hit "Add Cow" button and then "Calculate nutrient" button
 
-_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
+_**Expected Result:**_ 
+Cows Table should be updated with a new record that shows added cows
+* Type: Heavy adult cattle
+* Number of Cows: 12
+* Average weight (kg): 650
+* Total weight (kg): 7,800
 
-
-_**Step 2-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (kg) = 4. Click "Calculate by kg" button
-
-_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
-
-
-_**Step 3-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (kg) = 4 and Milk Fat (kg) = 3.5. Click "Calculate by kg" button
-
-_**Expected Result:**_
-
-1- Summary component of calculator is populated
-
-* Milk Sold Per Year (L): 100000.00
-* Milk Protein (Kg): 4.00
-* Milk Protein (%): 0.04
-* Milk Fat (Kg): 3.50
-* Milk Fat (%): 0.03
-* Nitrogen (Kg): 0.63
-* Nitrogen (%): 0.01
-* Phosphorus (Kg): 5.29
-* Phosphorus (%): 0.05
-* Potassium (Kg): 14.00
-* Potassium (%): 0.14
-* Sulphur (Kg): 6.00
-* Sulphur (%): 0.06
-
-_**Step 4 -**_ Enter input value for Milk Sold Per Year (L) = -10000 and Milk Protein (kg) = 4 and Milk Fat (kg) = 3.5. Click "Calculate by kg" button
-
-_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
+summary should be updated with nutrient values
+* Number of Cows: 12
+* Total weight (Kg): 7,800,
+* Phosphorus (Kg): 56.16,
+* Potassium (Kg): 15.60,
+* Sulphur (Kg): 62.40,
+* Nitrogen (Kg): 218.40
 
 
-_**Step 5-**_ Enter input value for Milk Sold Per Year (L) = 10000 and Milk Protein (kg) = -4 and Milk Fat (kg) = 3.5. Click "Calculate by kg" button
-
-_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
-
-_**Step 6-**_ Enter input value for Milk Sold Per Year (L) = 10000 and Milk Protein (kg) = 4 and Milk Fat (kg) = -3.5. Click "Calculate by kg" button
-
-_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
+_**Step 2-**_ Add new cow type, by providing name = Test and Weight = 100 and hitting "Add Type" button.
+_**Expected Result:**_ Table should be updated with new type
+* name: Test
+* weight: 100
+As the last record in table
 
 
-_**Step 7-**_ Enter input value for Milk Sold Per Year (L) = ABC and Milk Protein (kg) = 4 and Milk Fat (kg) = 3.5. Click "Calculate by kg" button
+_**Step 3-**_ Add new cow type and Using new cow type for calculating nutrient, user enters name = Test and Weight = 100 and hits "Add Type" button.
+Then he Selects "Test" type from Type dropdown, enter 1 for Number of Cows and hit "Add Cow" button
+and then "Calculate nutrient" button.
 
-_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
+_**Expected Result:**_ Table should be updated with new type
+* name: Test
+* weight: 100
+As the last record in table and
 
-_**Step 8-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (kg) = *&^ and Milk Fat (kg) = -3.5. Click "Calculate by kg" button
+Cows Table should be updated with a new record that shows added cows
+* Type: Heavy adult cattle
+* Number of Cows: 1
+* Average weight (kg): 100
+* Total weight (kg): 100
 
-_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
+summary should be updated with nutrient values
+* Number of Cows: 1
+* Total weight (Kg): 100,
+* Phosphorus (Kg): 0.72,
+* Potassium (Kg): 0.20,
+* Sulphur (Kg): 0.80,
+* Nitrogen (Kg): 2.80
 
-_**Step 9-**_ Enter input value for Milk Sold Per Year (L) = 10000 and Milk Protein (kg) = 4 and Milk Fat (kg) = -3.55555. Click "Calculate by kg" button
+_**Step 4 -**_ Select "Heavy adult cattle" type from Type dropdown, enter "-1" for Number of Cows and hit "Add Cow" button
 
-_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
+_**Expected Result:**_ API response is "undefined" and an error message is shown with a link to API containing rules.
 
-_**Step 10-**_ Enter input value for Milk Sold Per Year (L) = 10,000 and Milk Protein (kg) = 4 and Milk Fat (kg) = -3.5. Click "Calculate by kg" button
+_**Step 5-**_ Add new cow type, by providing name = "$Test" and Weight = 100 and hitting "Add Type" button.
+_**Expected Result:**_ API response is "undefined" and an error message is shown with a link to API containing rules.
 
-_**Expected Result:**_ Summary updated with "undefined" message and link to API containing rules
+_**Step 6-**_ Add new cow type, by providing name = "Test" and Weight = -100 and hitting "Add Type" button.
+_**Expected Result:**_ API response is "undefined" and an error message is shown with a link to API containing rules.

@@ -1,10 +1,8 @@
 #Farm Build Whole Farm Dairy Nutrient Calculator
 
-This is the nutrient calculator module of farm build javaScript library.
-
 This is the ‘Whole farm Dairy Nutrient Calculator’ module of farmbuild javaScript library.
 
-A ‘Whole Farm Nutrient Balance Calculator’ for Australian dairy farms has been developed in partnership with Murray Goulburn, the Gardiner Foundation and  DEDJTR. This javaScript library is a developer version of this calculator that can be used to model nutrient flow in and out of  a dairy Farms. Since Australian dairy farms generally import larger quantities of nutrients than they export, knowing the nutrient balance of a farm gives farmers the  potential to save money.
+A ‘Whole Farm Nutrient Balance Calculator’ for Australian dairy farms has been developed in partnership with Murray Goulburn, the Gardiner Foundation and  DEDJTR. This javaScript library is a developer version of this calculator that can be used to model nutrient flow in and out of  a dairy farms. Since Australian dairy farms generally import larger quantities of nutrients than they export, knowing the nutrient balance of a farm gives farmers the  potential to save money.
 
 
 #What is a nutrient balance calculator?

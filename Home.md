@@ -34,6 +34,7 @@ The ‘Whole Farm Nutrient Balance Calculator’ for Australian dairy farms was 
 The principal DEDJTR researchers are:
 * Dr. Cameron Gourley, Project Leader and Principal Research Scientist, Ellinbank. Victoria.
 * Ivor Awy, Senior Techical Officer, Ellinbank.  Victoria
+
 As part of the FarmWeb (www.depi.vic.gov.au/agriculture-and-food/dairy/farmweb-2.0-online-spatial-information-tools-to-improve-farm-productivity) and FarmBuild projects.  This calculator has been redeveloped into javascript based modular web services by
 * Dr Sirajul Islam, Research Scientist (ICT), Agriculture Research, DEDJTR, Bendigo.  Victoria.
 * Spatial Vision Consulting

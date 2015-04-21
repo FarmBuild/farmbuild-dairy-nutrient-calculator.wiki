@@ -30,7 +30,7 @@ of the farm.
 
 #Farm Build Whole Farm Dairy Nutrient Calculator Sources
 
-The ‘Whole Farm Nutrient Balance Calculator’ for Australian dairy farms was developed through The ‘Accounting for Nutrients on Australian Dairy Farms’ project (A4N). It has developed a nationally agreed nutrient accounting framework for N, P, K, S, Ca and Mg for the Australian dairy industry ([accounting4nutrients.com.au](accounting4nutrients.com.au)). 
+The ‘Whole Farm Nutrient Balance Calculator’ for Australian dairy farms was developed through The ‘Accounting for Nutrients on Australian Dairy Farms’ project (A4N). It has developed a nationally agreed nutrient accounting framework for N, P, K, S, Ca and Mg for the Australian dairy industry (www.accounting4nutrients.com.au). 
 The principal DEDJTR researchers are:
 * Dr. Cameron Gourley, Project Leader and Principal Research Scientist, Ellinbank. Victoria.
 * Ivor Awy, Senior Techical Officer, Ellinbank.  Victoria

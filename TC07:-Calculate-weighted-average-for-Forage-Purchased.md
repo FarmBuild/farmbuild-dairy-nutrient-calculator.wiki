@@ -8,17 +8,23 @@
 
 **Steps to Complete:**
 
-_**Step 1- **_ Select a Forage Type to be "Lucerne Hay"
+_**Step 1-**_ Select a Forage Type to be "Lucerne Hay"
 
 _**Expected Result-**_
+
 1. Wet Weight pre-selected
+
 2. N (%) = 3.34
+
 3. P (%) = 0.38
+
 4. K (%) = 2.03
+
 5. S (%) = 0.29
+
 6. ME (%) = 9.54
 
-_**Step 2 - **_
+_**Step 2 -**_
 Enter 1000 kg/year
 
 _**Expected Result-**_

@@ -136,3 +136,10 @@ _**Step 5-**_ Enter "!@#$%" as Amount Purchased
 _**Expected Result-**_
 
  API response is "undefined" and an error message is shown with a link to API containing rules.
+
+
+_**Step 6-**_ Enter "-1" as Amount Purchased
+
+_**Expected Result-**_
+
+ API response is "undefined" and an error message is shown with a link to API containing rules.

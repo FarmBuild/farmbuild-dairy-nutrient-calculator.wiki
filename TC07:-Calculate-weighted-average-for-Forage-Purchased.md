@@ -53,15 +53,18 @@ _**Expected Result-**_
 
 12. Weighted average: S (%) = 0.29
 
-13. Weighted average: ME (%) = 9.54
+13. Weighted average: ME (%) = 946.25
 
-14. Weighted average: N (kg) = 2779915 
+14. Weighted average: N (kg) = 27,799
 
-15. Weighted average: P (kg) = 3163
+15. Weighted average: P (kg) = 3,163
 
-16. Weighted average: K (kg) = 16896
+16. Weighted average: K (kg) = 16,896
 
-17. Weighted average: S (kg) = 2414
+17. Weighted average: S (kg) = 2,414
+
+18. Weighted average: Total ME = 7,940,142
+
 
 _**Step 3-**_
 
@@ -102,20 +105,22 @@ _**Expected Result-**_
 
 13. Weighted average: amount purchased = 1,032.30
 
-14. Weighted average: N (%) = 3.34
+14. Weighted average: N (%) = 3.08
 
-15. Weighted average: P (%) = 0.38
+15. Weighted average: P (%) = 0.37
 
 16. Weighted average: K (%) = 2.03
 
-17. Weighted average: S (%) = 0.29
+17. Weighted average: S (%) = 0.27
 
-18. Weighted average: ME (%) = 9.54
+18. Weighted average: ME (%) = 946.25
 
-19. Weighted average: N (kg) = 2779915 
+19. Weighted average: N (kg) = 31,839
 
-20. Weighted average: P (kg) = 3163
+20. Weighted average: P (kg) = 3,863
 
-21. Weighted average: K (kg) = 16896
+21. Weighted average: K (kg) = 20,936
 
-22. Weighted average: S (kg) = 2414
+22. Weighted average: S (kg) = 2,754
+
+23. Weighted average: Total ME = 9,768,142

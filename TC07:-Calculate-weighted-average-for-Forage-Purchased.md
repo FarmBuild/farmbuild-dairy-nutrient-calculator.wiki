@@ -124,3 +124,15 @@ _**Expected Result-**_
 22. Weighted average: S (kg) = 2,754
 
 23. Weighted average: Total ME = 9,768,142
+
+_**Step 4-**_ Enter "ABC" as Amount Purchased
+
+_**Expected Result-**_
+
+ API response is "undefined" and an error message is shown with a link to API containing rules.
+
+_**Step 5-**_ Enter "!@#$%" as Amount Purchased
+
+_**Expected Result-**_
+
+ API response is "undefined" and an error message is shown with a link to API containing rules.

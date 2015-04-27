@@ -90,17 +90,17 @@ _**Expected Result-**_
 
 7. N (kg) = 4040
 
-8. P (kg) = 3163
+8. P (kg) = 700
 
-9. K (kg) = 16896
+9. K (kg) = 4040
 
-10. S (kg) = 2414
+10. S (kg) = 340
 
-11. ME Purchased (kg) = 7940142
+11. ME Purchased (kg) = 1828000
 
-12. Weighted average: total = 1000
+12. Weighted average: total = 1200
 
-13. Weighted average: amount purchased = 832.30
+13. Weighted average: amount purchased = 1,032.30
 
 14. Weighted average: N (%) = 3.34
 

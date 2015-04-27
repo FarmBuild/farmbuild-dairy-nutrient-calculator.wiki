@@ -144,7 +144,9 @@ _**Expected Result-**_
 
  API response is "undefined" and an error message is shown with a link to API containing rules.
 
-_**Step 7- **_ Delete a row
+
+_**Step 7-**_ Delete a row
+
 
 _**Expected Result-**_
 1. Amount Purchased = 832.3

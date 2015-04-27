@@ -143,3 +143,42 @@ _**Step 6-**_ Enter "-1" as Amount Purchased
 _**Expected Result-**_
 
  API response is "undefined" and an error message is shown with a link to API containing rules.
+
+_**Step 7- **_ Delete a row
+
+_**Expected Result-**_
+1. Amount Purchased = 832.3
+
+2. N (kg) = 27799
+
+3. P (kg) = 3163
+
+4. K (kg) = 16896
+
+5. S (kg) = 2414
+
+6. ME Purchased (kg) = 7940142
+
+7. Weighted average: total = 1000
+
+8. Weighted average: amount purchased = 832.30
+
+9. Weighted average: N (%) = 3.34
+
+10. Weighted average: P (%) = 0.38
+
+11. Weighted average: K (%) = 2.03
+
+12. Weighted average: S (%) = 0.29
+
+13. Weighted average: ME (%) = 946.25
+
+14. Weighted average: N (kg) = 27,799
+
+15. Weighted average: P (kg) = 3,163
+
+16. Weighted average: K (kg) = 16,896
+
+17. Weighted average: S (kg) = 2,414
+
+18. Weighted average: Total ME = 7,940,142

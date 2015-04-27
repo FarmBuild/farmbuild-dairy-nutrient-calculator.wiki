@@ -25,7 +25,7 @@ _**Expected Result-**_
 6. ME (%) = 9.54
 
 _**Step 2 -**_
-Enter 1000 kg/year
+Enter 1000 kg/year as Amount Purchased
 
 _**Expected Result-**_
 
@@ -63,3 +63,8 @@ _**Expected Result-**_
 
 17. Weighted average: S (kg) = 2414
 
+_**Step 3- **_
+1. Add a new row
+2. Select a Forage Type to be "Cereal silage"
+3. Enter 200 kg/year as Amount Purchased
+4. Select "Dry Weight"

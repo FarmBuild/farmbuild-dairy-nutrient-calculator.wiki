@@ -85,6 +85,7 @@ Forage types count is increased by 1.
 _**Step 4-**_ Forage type with index 3 should be removed
 
 * Count is 32
+
 remove the 4th type in the list
 
 _**Expected Result-**_

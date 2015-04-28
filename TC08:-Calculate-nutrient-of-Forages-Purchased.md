@@ -60,6 +60,8 @@ Metabolisable Energy Percentage: 9.75
 
 _**Step 3-**_ Add a new forage type, enter values  as follow:
 
+* Count is 32
+
 Name = 'New Forage Type 1'
 
 Dry Matter Percentage = 0.8
@@ -74,6 +76,19 @@ Sulphur Percentage = 0.4
 
 Metabolisable Energy Percentage = 9
 
+Count is 33
+
 _**Expected Result-**_
 
 Forage types count is increased by 1.
+
+_**Step 4-**_ Forage type with index 3 should be removed
+
+* Count is 32
+remove the 4th type in the list
+
+_**Expected Result-**_
+
+Forage types count is decreased by 1.
+
+* Count is 31

@@ -12,7 +12,7 @@ weight: 1000
 
 Nitrogen In Kg: 29.9
 
-Nitrogen Percentage: 2.99
+Nitrogen Percentage: 0.0299
 
 Potassium Percentage: 2.68
 
@@ -30,14 +30,22 @@ Dry Matter Weight: 444.5
 
 weight: 1000
 
-Nitrogen In Kg: 29.9
+Nitrogen In Kg: 13.29055
 
-Nitrogen Percentage: 2.99
+Nitrogen Percentage: 0.0299
 
-Potassium Percentage: 2.68
+Potassium Percentage: 11.912600000000001
 
-Potassium In Kg: 26.8
+Potassium In Kg: 0.026800000000000004
 
-Phosphorus In Kg: 3.4
+Phosphorus In Kg: 1.5112999999999999
 
-Phosphorus Percentage: 0.34
+Phosphorus Percentage: 0.0034
+
+Sulphur In Kg: 2.2225
+
+Sulphur Percentage: 0.005
+
+Metabolisable Energy In Kg: 43.338750000000005
+
+Metabolisable Energy Percentage: 0.0975

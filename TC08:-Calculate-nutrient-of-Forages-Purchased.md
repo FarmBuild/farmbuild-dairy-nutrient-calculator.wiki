@@ -14,6 +14,10 @@ Nitrogen In Kg: 29.9
 
 Nitrogen Percentage: 2.99
 
+Potassium Percentage: 2.68
+
+Potassium In Kg: 26.8
+
 Phosphorus In Kg: 3.4
 
 Phosphorus Percentage: 0.34

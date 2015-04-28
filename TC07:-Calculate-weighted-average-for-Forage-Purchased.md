@@ -29,7 +29,7 @@ Enter 1000 kg/year as Amount Purchased
 
 _**Expected Result-**_
 
-1. Amount Purchased = 832.3
+1. Dry Amount Purchased = 832.3
 
 2. N (kg) = 27799
 

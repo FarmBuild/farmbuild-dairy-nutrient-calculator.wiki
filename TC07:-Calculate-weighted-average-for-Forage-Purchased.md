@@ -1,4 +1,4 @@
-**Summary:** Using FarmBuild Nutrient Calculator to calculate the weighted average for Forage Purchased
+**Summary:** Using FarmBuild Nutrient Calculator to calculate the weighted average for Forage Purchased (Dried)
 
 **Environment:** QA Test environment, Existing calculator environment
 

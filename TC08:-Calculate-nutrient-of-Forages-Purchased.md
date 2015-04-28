@@ -60,7 +60,7 @@ Metabolisable Energy Percentage: 9.75
 
 _**Step 3-**_ Add a new forage type, enter values  as follow:
 
-name = 'New Forage Type 1'
+Name = 'New Forage Type 1'
 
 Dry Matter Percentage = 0.8
 
@@ -70,7 +70,7 @@ Phosphorus Percentage = 0.3
 
 Potassium Percentage = 2.1
 
-sulphur Percentage = 0.4
+Sulphur Percentage = 0.4
 
 Metabolisable Energy Percentage = 9
 

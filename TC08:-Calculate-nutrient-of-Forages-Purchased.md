@@ -76,7 +76,7 @@ Sulphur Percentage = 0.4
 
 Metabolisable Energy Percentage = 9
 
-Count is 33
+* Count is 33
 
 _**Expected Result-**_
 

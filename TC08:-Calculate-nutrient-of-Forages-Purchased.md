@@ -2,7 +2,7 @@
 
 **Steps to Complete:**
 
-_**Step 1-**_ Select a Forage Type to be "Lucerne Hay", enter weight (1000), select dry and hit calculate.
+_**Step 1-**_ Select a Forage Type to be "Average crop", enter weight (1000), select dry and hit calculate.
 
 _**Expected Result-**_
 

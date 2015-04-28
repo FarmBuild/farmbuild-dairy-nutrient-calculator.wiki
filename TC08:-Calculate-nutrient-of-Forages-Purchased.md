@@ -10,10 +10,10 @@ Dry Matter Weight: 1000
 
 weight: 1000
 
-Nitrogen In Kg: 33
+Nitrogen In Kg: 29.9
 
-Nitrogen Percentage: 3.34
+Nitrogen Percentage: 2.99
 
-Phosphorus In Kg: 4
+Phosphorus In Kg: 3.4
 
-Phosphorus Percentage: 0.38
+Phosphorus Percentage: 0.34

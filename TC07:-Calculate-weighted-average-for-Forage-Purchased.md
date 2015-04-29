@@ -219,35 +219,35 @@ _**Step 9-**_ Add a new forage type, enter values  as follow:
 
 * Count is 32
 
-Name = 'New Forage Type 1'
+1. Name = 'New Forage Type 1'
 
-Dry Matter Percentage = 0.8
+2. Dry Matter Percentage = 0.8
 
-Nitrogen Percentage = 2
+3. Nitrogen Percentage = 2
 
-Phosphorus Percentage = 0.3
+4. Phosphorus Percentage = 0.3
 
-Potassium Percentage = 2.1
+5. Potassium Percentage = 2.1
 
-Sulphur Percentage = 0.4
+6. Sulphur Percentage = 0.4
 
-Metabolisable Energy Percentage = 9
+7. Metabolisable Energy Percentage = 9
 
-* Count is 33
+8. Count is 33
 
 _**Expected Result-**_
 
 Forage types count is increased by 1.
 
 
-_**Step 10-**_ Forage type with index 3 should be removed
+_**Step 10-**_ 
 
-* Count is 32
+1. Remove 4th Forage type within the list (with index 3)
 
-remove the 4th type in the list
+2. Current Count is 32
 
 _**Expected Result-**_
 
-Forage types count is decreased by 1.
+1. Forage types count is decreased by 1.
 
-* Count is 31
+2. Count is 31

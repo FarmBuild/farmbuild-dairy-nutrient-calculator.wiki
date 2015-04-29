@@ -217,9 +217,9 @@ _**Expected Result-**_
 
 _**Step 9-**_ 
 
-1. Current count is 32 
+1 - Current count is 32 
 
-2. Add a new forage type, enter values as follow:
+2 - Add a new forage type, enter values as follow:
 
 2.1. Name = 'New Forage Type 1'
 
@@ -235,7 +235,7 @@ _**Step 9-**_
 
 2.7. Metabolisable Energy Percentage = 9
 
-3. Count updated to 33
+3- Count updated to 33
 
 _**Expected Result-**_
 
@@ -244,9 +244,9 @@ Forage types count is increased by 1.
 
 _**Step 10-**_ 
 
-1. Remove 4th Forage type within the list (with index 3)
+1 - Remove 4th Forage type within the list (with index 3)
 
-2. Current Count is 32
+2 - Current Count is 32
 
 _**Expected Result-**_
 

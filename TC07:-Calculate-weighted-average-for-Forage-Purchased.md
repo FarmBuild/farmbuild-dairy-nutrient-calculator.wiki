@@ -70,29 +70,29 @@ _**Step 3-**_ Select a Forage Type to be "Average crop", enter weight (1000), se
 
 _**Expected Result-**_
 
-Dry Matter Weight: 444.5
+1. Dry Matter Weight: 444.5
 
-weight: 1000
+2. weight: 1000
 
-Nitrogen In Kg: 13.29055
+3. Nitrogen In Kg: 13.29055
 
-Nitrogen Percentage: 2.99
+4. Nitrogen Percentage: 2.99
 
-Potassium Percentage: 2.6800000000000004
+5. Potassium Percentage: 2.6800000000000004
 
-Potassium In Kg: 11.912600000000001
+6. Potassium In Kg: 11.912600000000001
 
-Phosphorus In Kg: 1.5112999999999999
+7. Phosphorus In Kg: 1.5112999999999999
 
-Phosphorus Percentage: 0.34
+8. Phosphorus Percentage: 0.34
 
-Sulphur In Kg: 2.2225
+9. Sulphur In Kg: 2.2225
 
-Sulphur Percentage: 0.5
+10. Sulphur Percentage: 0.5
 
-ME In Kg: 43.338750000000005
+11. ME In Kg: 43.338750000000005
 
-ME Percentage: 9.75
+12. ME Percentage: 9.75
 
 _**Step 4-**_
 
@@ -168,14 +168,14 @@ _**Expected Result-**_
  API response is "undefined" and an error message is shown with a link to API containing rules.
 
 
-_**Step 6-**_ Enter "-1" as Amount Purchased
+_**Step 7-**_ Enter "-1" as Amount Purchased
 
 _**Expected Result-**_
 
  API response is "undefined" and an error message is shown with a link to API containing rules.
 
 
-_**Step 7-**_ Delete a row
+_**Step 8-**_ Delete a row
 
 _**Expected Result-**_
 1. Amount Purchased = 832.3
@@ -215,7 +215,7 @@ _**Expected Result-**_
 18. Weighted average: Total ME = 7,940,142
 
 
-_**Step 8-**_ Add a new forage type, enter values  as follow:
+_**Step 9-**_ Add a new forage type, enter values  as follow:
 
 * Count is 32
 
@@ -240,7 +240,7 @@ _**Expected Result-**_
 Forage types count is increased by 1.
 
 
-_**Step 9-**_ Forage type with index 3 should be removed
+_**Step 10-**_ Forage type with index 3 should be removed
 
 * Count is 32
 

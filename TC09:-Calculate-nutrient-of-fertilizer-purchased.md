@@ -59,7 +59,6 @@ _**Expected Result-**_
 17. Weighted average: S (kg) = 16,000
 
 
-
 _**Step 3-**_ Select a fertilizer purchased Type to be "Hay Blend", enter weight (200), select dry and hit calculate.
 
 _**Expected Result-**_
@@ -84,11 +83,12 @@ _**Expected Result-**_
 
 10. Sulphur Percentage: 4.7
 
+
 _**Step 4-**_
 
 1. Add a new row
 
-2. Select a Forage Type to be "Cereal silage"
+2. Select a  fertilizer purchased Type to be "Shed bedding"
 
 3. Enter 200 kg/year as Amount Purchased
 
@@ -99,49 +99,41 @@ _**Expected Result-**_
 
 1. Amount Purchased = 200.0
 
-2. N (%) = 2.02
+2. N (%) = 0.21
 
-3. P (%) = 0.35
+3. P (%) = 0.06
 
-4. K (%) = 2.02 
+4. K (%) = 0.24 
 
-5. S (%) = 0.17
+5. S (%) = 0.04
 
-6. ME (%) = 9.14
+7. N (kg) = 420
 
-7. N (kg) = 4040
+8. P (kg) = 120
 
-8. P (kg) = 700
+9. K (kg) = 480
 
-9. K (kg) = 4040
+10. S (kg) = 80
 
-10. S (kg) = 340
+12. Weighted average: total = 1,400.00
 
-11. ME Purchased (kg) = 1828000
+13. Weighted average: amount purchased = 1,400.00
 
-12. Weighted average: total = 1200
+14. Weighted average: N (%) = 14.80
 
-13. Weighted average: amount purchased = 1,032.30
+15. Weighted average: P (%) = 14.94
 
-14. Weighted average: N (%) = 3.08
+16. Weighted average: K (%) = 3.43
 
-15. Weighted average: P (%) = 0.37
+17. Weighted average: S (%) = 1.82
 
-16. Weighted average: K (%) = 2.03
+19. Weighted average: N (kg) = 207,220
 
-17. Weighted average: S (%) = 0.27
+20. Weighted average: P (kg) = 209,120
 
-18. Weighted average: ME (%) = 946.25
+21. Weighted average: K (kg) = 48,080
 
-19. Weighted average: N (kg) = 31,839
-
-20. Weighted average: P (kg) = 3,863
-
-21. Weighted average: K (kg) = 20,936
-
-22. Weighted average: S (kg) = 2,754
-
-23. Weighted average: Total ME = 9,768,142
+22. Weighted average: S (kg) = 25,480
 
 
 _**Step 5-**_ Enter "ABC" as Amount Purchased
@@ -164,45 +156,34 @@ _**Expected Result-**_
 
  API response is "undefined" and an error message is shown with a link to API containing rules.
 
-
-_**Step 8-**_ Delete a row
+_**Step 8-**_ Delete the last row
 
 _**Expected Result-**_
-1. Amount Purchased = 832.3
+1. DAP line item remains
 
-2. N (kg) = 27799
+2. Hay Blend item remains
 
-3. P (kg) = 3163
+3. Shed bedding removed
 
-4. K (kg) = 16896
+7. Weighted average: total = 1200
 
-5. S (kg) = 2414
+8. Weighted average: amount purchased = 1200
 
-6. ME Purchased (kg) = 7940142
+9. Weighted average: N (%) = 17.23
 
-7. Weighted average: total = 1000
+10. Weighted average: P (%) = 17.42
 
-8. Weighted average: amount purchased = 832.30
+11. Weighted average: K (%) = 3.97
 
-9. Weighted average: N (%) = 3.34
+12. Weighted average: S (%) = 2.12
 
-10. Weighted average: P (%) = 0.38
+14. Weighted average: N (kg) = 206,800
 
-11. Weighted average: K (%) = 2.03
+15. Weighted average: P (kg) = 209,000
 
-12. Weighted average: S (%) = 0.29
+16. Weighted average: K (kg) = 47,600
 
-13. Weighted average: ME (%) = 946.25
-
-14. Weighted average: N (kg) = 27,799
-
-15. Weighted average: P (kg) = 3,163
-
-16. Weighted average: K (kg) = 16,896
-
-17. Weighted average: S (kg) = 2,414
-
-18. Weighted average: Total ME = 7,940,142
+17. Weighted average: S (kg) = 25,400
 
 
 _**Step 9-**_ 

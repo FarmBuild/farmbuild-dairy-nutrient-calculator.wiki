@@ -215,25 +215,27 @@ _**Expected Result-**_
 18. Weighted average: Total ME = 7,940,142
 
 
-_**Step 9-**_ Add a new forage type, enter values  as follow:
+_**Step 9-**_ 
 
-* Count is 32
+1. Current count is 32 
 
-1. Name = 'New Forage Type 1'
+2. Add a new forage type, enter values as follow:
 
-2. Dry Matter Percentage = 0.8
+2.1. Name = 'New Forage Type 1'
 
-3. Nitrogen Percentage = 2
+2.2. Dry Matter Percentage = 0.8
 
-4. Phosphorus Percentage = 0.3
+2.3. Nitrogen Percentage = 2
 
-5. Potassium Percentage = 2.1
+2.4. Phosphorus Percentage = 0.3
 
-6. Sulphur Percentage = 0.4
+2.5. Potassium Percentage = 2.1
 
-7. Metabolisable Energy Percentage = 9
+2.6. Sulphur Percentage = 0.4
 
-8. Count is 33
+2.7. Metabolisable Energy Percentage = 9
+
+3. Count updated to 33
 
 _**Expected Result-**_
 

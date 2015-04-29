@@ -66,7 +66,35 @@ _**Expected Result-**_
 18. Weighted average: Total ME = 7,940,142
 
 
-_**Step 3-**_
+_**Step 3-**_ Select a Forage Type to be "Average crop", enter weight (1000), select wet and hit calculate.
+
+_**Expected Result-**_
+
+Dry Matter Weight: 444.5
+
+weight: 1000
+
+Nitrogen In Kg: 13.29055
+
+Nitrogen Percentage: 2.99
+
+Potassium Percentage: 2.6800000000000004
+
+Potassium In Kg: 11.912600000000001
+
+Phosphorus In Kg: 1.5112999999999999
+
+Phosphorus Percentage: 0.34
+
+Sulphur In Kg: 2.2225
+
+Sulphur Percentage: 0.5
+
+ME In Kg: 43.338750000000005
+
+ME Percentage: 9.75
+
+_**Step 4-**_
 
 1. Add a new row
 
@@ -125,13 +153,15 @@ _**Expected Result-**_
 
 23. Weighted average: Total ME = 9,768,142
 
-_**Step 4-**_ Enter "ABC" as Amount Purchased
+
+_**Step 5-**_ Enter "ABC" as Amount Purchased
 
 _**Expected Result-**_
 
  API response is "undefined" and an error message is shown with a link to API containing rules.
 
-_**Step 5-**_ Enter "!@#$%" as Amount Purchased
+
+_**Step 6-**_ Enter "!@#$%" as Amount Purchased
 
 _**Expected Result-**_
 
@@ -146,7 +176,6 @@ _**Expected Result-**_
 
 
 _**Step 7-**_ Delete a row
-
 
 _**Expected Result-**_
 1. Amount Purchased = 832.3
@@ -184,3 +213,41 @@ _**Expected Result-**_
 17. Weighted average: S (kg) = 2,414
 
 18. Weighted average: Total ME = 7,940,142
+
+
+_**Step 8-**_ Add a new forage type, enter values  as follow:
+
+* Count is 32
+
+Name = 'New Forage Type 1'
+
+Dry Matter Percentage = 0.8
+
+Nitrogen Percentage = 2
+
+Phosphorus Percentage = 0.3
+
+Potassium Percentage = 2.1
+
+Sulphur Percentage = 0.4
+
+Metabolisable Energy Percentage = 9
+
+* Count is 33
+
+_**Expected Result-**_
+
+Forage types count is increased by 1.
+
+
+_**Step 9-**_ Forage type with index 3 should be removed
+
+* Count is 32
+
+remove the 4th type in the list
+
+_**Expected Result-**_
+
+Forage types count is decreased by 1.
+
+* Count is 31

@@ -70,15 +70,15 @@ _**Step 3-**_ Select a Forage Type to be "Average Concentrate", enter weight (10
 
 _**Expected Result-**_
 
-1. Dry Matter Weight: 444.5
+1. Wet Matter Weight: 760.0
 
 2. weight: 1000
 
-3. Nitrogen In Kg: 13.29055
+3. Nitrogen In Kg: 3.88
 
-4. Nitrogen Percentage: 2.99
+4. Nitrogen Percentage: 0.64
 
-5. Potassium Percentage: 2.6800000000000004
+5. Potassium Percentage: 0.74
 
 6. Potassium In Kg: 11.912600000000001
 

@@ -54,40 +54,35 @@ _**Expected Result-**_
 
 15. Weighted average: P (kg) = 200,000
 
-16. Weighted average: K (kg) = 16,896
+16. Weighted average: K (kg) = 0
 
-17. Weighted average: S (kg) = 2,414
-
-18. Weighted average: Total ME = 7,940,142
+17. Weighted average: S (kg) = 16,000
 
 
-_**Step 3-**_ Select a Forage Type to be "Average crop", enter weight (1000), select wet and hit calculate.
+
+_**Step 3-**_ Select a fertilizer purchased Type to be "Hay Blend", enter weight (200), select dry and hit calculate.
 
 _**Expected Result-**_
 
-1. Dry Matter Weight: 444.5
+1. Dry Matter Weight: 200
 
-2. weight: 1000
+2. weight: 200
 
-3. Nitrogen In Kg: 13.29055
+3. Nitrogen In Kg: 26800
 
-4. Nitrogen Percentage: 2.99
+4. Nitrogen Percentage: 13.4
 
-5. Potassium Percentage: 2.6800000000000004
+5. Potassium Percentage: 23.8
 
-6. Potassium In Kg: 11.912600000000001
+6. Potassium In Kg: 47600
 
-7. Phosphorus In Kg: 1.5112999999999999
+7. Phosphorus In Kg: 4.5
 
-8. Phosphorus Percentage: 0.34
+8. Phosphorus Percentage: 9000
 
-9. Sulphur In Kg: 2.2225
+9. Sulphur In Kg: 9400
 
-10. Sulphur Percentage: 0.5
-
-11. ME In Kg: 43.338750000000005
-
-12. ME Percentage: 9.75
+10. Sulphur Percentage: 4.7
 
 _**Step 4-**_
 

@@ -29,7 +29,7 @@ Enter 1000 kg/year as Amount Purchased
 
 _**Expected Result-**_
 
-1. Dry Amount Purchased = 1000
+1. Wet Amount Purchased = 1000
 
 2. N (kg) = 20500
 
@@ -74,31 +74,31 @@ _**Expected Result-**_
 
 2. weight: 1000
 
-3. Nitrogen In Kg: 3.88
+3. Nitrogen In Kg: 29488
 
-4. Nitrogen Percentage: 0.64
+4. Nitrogen Percentage: 3.88
 
 5. Potassium Percentage: 0.74
 
-6. Potassium In Kg: 11.912600000000001
+6. Potassium In Kg: 5624
 
-7. Phosphorus In Kg: 1.5112999999999999
+7. Phosphorus In Kg: 4864
 
-8. Phosphorus Percentage: 0.34
+8. Phosphorus Percentage: 0.64
 
-9. Sulphur In Kg: 2.2225
+9. Sulphur In Kg: 2432
 
-10. Sulphur Percentage: 0.5
+10. Sulphur Percentage: 0.32
 
-11. ME In Kg: 43.338750000000005
+11. ME In Kg: 9591200
 
-12. ME Percentage: 9.75
+12. ME Percentage: 
 
 _**Step 4-**_
 
 1. Add a new row
 
-2. Select a Forage Type to be "Cereal silage"
+2. Select a Concentrates Type to be "Fruit"
 
 3. Enter 200 kg/year as Amount Purchased
 
@@ -109,49 +109,49 @@ _**Expected Result-**_
 
 1. Amount Purchased = 200.0
 
-2. N (%) = 2.02
+2. N (%) = 2.74
 
-3. P (%) = 0.35
+3. P (%) = 0.5
 
-4. K (%) = 2.02 
+4. K (%) = 3.66 
 
-5. S (%) = 0.17
+5. S (%) = 0.21
 
-6. ME (%) = 9.14
+6. ME (%) = 11.6
 
-7. N (kg) = 4040
+7. N (kg) = 5480
 
-8. P (kg) = 700
+8. P (kg) = 1000
 
-9. K (kg) = 4040
+9. K (kg) = 7320
 
-10. S (kg) = 340
+10. S (kg) = 420
 
-11. ME Purchased (kg) = 1828000
+11. ME Purchased (kg) = 2320000
 
 12. Weighted average: total = 1200
 
-13. Weighted average: amount purchased = 1,032.30
+13. Weighted average: amount purchased = 960
 
-14. Weighted average: N (%) = 3.08
+14. Weighted average: N (%) = 3.64
 
-15. Weighted average: P (%) = 0.37
+15. Weighted average: P (%) = 0.61
 
-16. Weighted average: K (%) = 2.03
+16. Weighted average: K (%) = 1.35
 
-17. Weighted average: S (%) = 0.27
+17. Weighted average: S (%) = 0.30
 
-18. Weighted average: ME (%) = 946.25
+18. Weighted average: ME (%) = 1240.7
 
-19. Weighted average: N (kg) = 31,839
+19. Weighted average: N (kg) = 34968
 
-20. Weighted average: P (kg) = 3,863
+20. Weighted average: P (kg) = 5864
 
-21. Weighted average: K (kg) = 20,936
+21. Weighted average: K (kg) = 12944
 
-22. Weighted average: S (kg) = 2,754
+22. Weighted average: S (kg) = 2,852
 
-23. Weighted average: Total ME = 9,768,142
+23. Weighted average: Total ME = 11,911,200
 
 
 _**Step 5-**_ Enter "ABC" as Amount Purchased
@@ -175,46 +175,39 @@ _**Expected Result-**_
  API response is "undefined" and an error message is shown with a link to API containing rules.
 
 
-_**Step 8-**_ Delete a row
+_**Step 8-**_ Delete the last row
 
 _**Expected Result-**_
-1. Amount Purchased = 832.3
 
-2. N (kg) = 27799
+1. Barley Grain line item remains
 
-3. P (kg) = 3163
+2. Average concentrate line item remains
 
-4. K (kg) = 16896
+3. Fruit line item removed
 
-5. S (kg) = 2414
+4. Wet Matter Weight: 960
 
-6. ME Purchased (kg) = 7940142
+2. weight: 1200
 
-7. Weighted average: total = 1000
+3. Nitrogen In Kg: 34,968
 
-8. Weighted average: amount purchased = 832.30
+4. Nitrogen Percentage: 3.64
 
-9. Weighted average: N (%) = 3.34
+5. Potassium Percentage: 1.35
 
-10. Weighted average: P (%) = 0.38
+6. Potassium In Kg: 12944
 
-11. Weighted average: K (%) = 2.03
+7. Phosphorus In Kg: 5864
 
-12. Weighted average: S (%) = 0.29
+8. Phosphorus Percentage: 0.61
 
-13. Weighted average: ME (%) = 946.25
+9. Sulphur In Kg: 2852
 
-14. Weighted average: N (kg) = 27,799
+10. Sulphur Percentage: 0.30
 
-15. Weighted average: P (kg) = 3,163
+11. ME In Kg: 11,911,200
 
-16. Weighted average: K (kg) = 16,896
-
-17. Weighted average: S (kg) = 2,414
-
-18. Weighted average: Total ME = 7,940,142
-
-
+12. ME Percentage: 
 _**Step 9-**_ 
 
 1 - Current count is 32 

@@ -8,7 +8,7 @@
 
 **Steps to Complete:**
 
-_**Step 1-**_ Select a Forage Type to be "Barley Grain"
+_**Step 1-**_ Select a Concentrates Type to be "Barley Grain"
 
 _**Expected Result-**_
 
@@ -66,7 +66,7 @@ _**Expected Result-**_
 18. Weighted average: Total ME = 12,330,000
 
 
-_**Step 3-**_ Select a Forage Type to be "Average Concentrate", enter weight (1000), select wet and hit calculate.
+_**Step 3-**_ Select a Concentrates Type to be "Average Concentrate", enter weight (1000), select wet and hit calculate.
 
 _**Expected Result-**_
 

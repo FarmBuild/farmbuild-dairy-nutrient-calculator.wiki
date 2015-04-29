@@ -188,42 +188,41 @@ _**Expected Result-**_
 
 _**Step 9-**_ 
 
-1 - Current count is 32 
+1 - Current count is 30
 
-2 - Add a new forage type, enter values as follow:
+2 - Add a new fertilizer purchased type, enter values as follow:
 
-2.1. Name = 'New Forage Type 1'
+2.1. Name = 'New Fertilizer Type 1'
 
-2.2. Dry Matter Percentage = 0.8
+2.2. Dry Matter Percentage = 11.3
 
-2.3. Nitrogen Percentage = 2
+2.3. Nitrogen Percentage = 1.2
 
-2.4. Phosphorus Percentage = 0.3
+2.4. Phosphorus Percentage = 0.8
 
-2.5. Potassium Percentage = 2.1
+2.5. Potassium Percentage = 19.6
 
-2.6. Sulphur Percentage = 0.4
+2.6. Sulphur Percentage = 6
 
-2.7. Metabolisable Energy Percentage = 9
-
+2.7. Metabolisable Energy Percentage = 100
 
 
 _**Expected Result-**_
 
-1. Forage types count is increased by 1.
+1. Fertilizer purchased types count is increased by 1.
 
-2. Count updated to 33
+2. Count updated to 31
 
 
 _**Step 10-**_ 
 
-1 - Remove 4th Forage type within the list (with index 3)
+1 - Remove 4th fertilizer purchased type within the list (with index 3)
 
-2 - Current Count is 32
+2 - Current Count is 31
 
 
 _**Expected Result-**_
 
-1. Forage types count is decreased by 1.
+1. Fertilizer purchased types count is decreased by 1.
 
-2. Count updated to 31
+2. Count updated to 30

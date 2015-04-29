@@ -235,11 +235,13 @@ _**Step 9-**_
 
 2.7. Metabolisable Energy Percentage = 9
 
-3- Count updated to 33
+
 
 _**Expected Result-**_
 
-Forage types count is increased by 1.
+1. Forage types count is increased by 1.
+
+2. Count updated to 33
 
 
 _**Step 10-**_ 
@@ -248,8 +250,9 @@ _**Step 10-**_
 
 2 - Current Count is 32
 
+
 _**Expected Result-**_
 
 1. Forage types count is decreased by 1.
 
-2. Count is 31
+2. Count updated to 31

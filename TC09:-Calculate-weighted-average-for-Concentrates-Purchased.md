@@ -94,6 +94,7 @@ _**Expected Result-**_
 
 12. ME Percentage: 
 
+
 _**Step 4-**_
 
 1. Add a new row
@@ -208,13 +209,15 @@ _**Expected Result-**_
 11. ME In Kg: 11,911,200
 
 12. ME Percentage: 
+
+
 _**Step 9-**_ 
 
-1 - Current count is 32 
+1 - Current count is 25
 
-2 - Add a new forage type, enter values as follow:
+2 - Add a new Concentrates type, enter values as follow:
 
-2.1. Name = 'New Forage Type 1'
+2.1. Name = 'New Concentrates Type 1'
 
 2.2. Dry Matter Percentage = 0.8
 
@@ -232,20 +235,20 @@ _**Step 9-**_
 
 _**Expected Result-**_
 
-1. Forage types count is increased by 1.
+1. Concentrates types count is increased by 1.
 
-2. Count updated to 33
+2. Count updated to 26
 
 
 _**Step 10-**_ 
 
-1 - Remove 4th Forage type within the list (with index 3)
+1 - Remove 4th Concentrates type within the list (with index 3)
 
-2 - Current Count is 32
+2 - Current Count is 26
 
 
 _**Expected Result-**_
 
-1. Forage types count is decreased by 1.
+1. Concentrates types count is decreased by 1.
 
-2. Count updated to 31
+2. Count updated to 25

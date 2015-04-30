@@ -44,6 +44,7 @@ j. k Kg = 0
 k. S kg = 64
 
 
+
 3- "Superphosphate (Super)" type selected with the following data:
 
 a. Amount purchased = 13
@@ -69,6 +70,8 @@ j. k Kg = 0
 k. S kg = 1430
 
 
+
+
 4- "Urea" type selected with the following data:
 
 a. Amount purchased = 11
@@ -92,6 +95,7 @@ i. p Kg = 0
 j. k Kg = 0
 
 k. S kg = 0
+
 
 
 5- Weighted Average:

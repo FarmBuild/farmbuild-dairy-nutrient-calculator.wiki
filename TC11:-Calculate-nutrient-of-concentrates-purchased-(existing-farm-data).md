@@ -79,48 +79,56 @@ m. ME purchased = 98688
 
 
 
-4- "Urea" type selected with the following data:
+4- "Fruit" type selected with the following data:
 
-a. Amount purchased = 11
+a. Amount purchased = 3.28
 
 b. Basis = Dry Weight
 
-c. Amount purchased = 11
+c. Amount purchased = 3.3
 
-d. N % = 46
+d. N % = 2.74
 
-e. p % = 0
+e. p % = 0.5
 
-f. K % = 0
+f. K % = 3.66
 
-g. S % = 0
+g. S % = 0.21
 
-h. N Kg = 5060
+h. ME = 11.6
 
-i. p Kg = 0
+i. N Kg = 90
 
-j. k Kg = 0
+j. p Kg = 17
 
-k. S kg = 0
+k. k Kg = 121
+
+l. S kg = 7
+
+m. ME Purchased = 38280
 
 
 
 5- Weighted Average:
 
-a. Total = 28
+a. Total = 394.34
 
-b. N % = 20.64
+b. N % = 2.73
 
-c. p % = 6.94
+c. p % = 0.70
 
-d. K % = 0.00
+d. K % = 0.74
 
-e. S % = 5.34
+e. S % = 0.26
 
-f. N Kg = 5,780
+f. ME = 1256.10
 
-g. p Kg = 1,944
+g. N Kg = 10,761
 
-h. k Kg = 0
+h. p Kg = 2,756
 
-i. S kg = 1,494
+i. k Kg = 2930
+
+j. S kg = 1,020
+
+k. Total = 4,954,078

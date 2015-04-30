@@ -20,8 +20,8 @@ _**Expected Result -**_
 1. Data loaded successfully
 
 2. "DAP" type selected with the following data:
-* Amount purchased = 4
-* Basis = Dry Weight
+a. Amount purchased = 4
+b. Basis = Dry Weight
 - Amount purchased = 4.0
 - N % = 18
 - p % = 20

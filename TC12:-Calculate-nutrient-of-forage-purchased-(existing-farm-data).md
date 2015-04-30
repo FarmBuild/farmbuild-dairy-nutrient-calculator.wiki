@@ -79,56 +79,56 @@ m. ME purchased = 802314
 
 
 
-4- "Fruit" type selected with the following data:
+4- "Cereal hay" type selected with the following data:
 
-a. Amount purchased = 3.28
+a. Amount purchased = 220.5
 
 b. Basis = Dry Weight
 
-c. Amount purchased = 3.3
+c. Amount purchased = 220.5
 
-d. N % = 2.74
+d. N % = 1.54
 
-e. p % = 0.5
+e. p % = 0.22
 
-f. K % = 3.66
+f. K % = 1.83
 
-g. S % = 0.21
+g. S % = 0.17
 
-h. ME = 11.6
+h. ME = 8.32
 
-i. N Kg = 90
+i. N Kg = 3396
 
-j. p Kg = 17
+j. p Kg = 485
 
-k. k Kg = 121
+k. k Kg = 4035
 
-l. S kg = 7
+l. S kg = 375
 
-m. ME Purchased = 38280
+m. ME Purchased = 1834560
 
 
 
 5- Weighted Average:
 
-a. Total = 394.34
+a. Total = 766.49
 
-b. N % = 2.73
+b. N % = 1.67
 
-c. p % = 0.70
+c. p % = 0.24
 
-d. K % = 0.74
+d. K % = 1.71
 
-e. S % = 0.26
+e. S % = 0.20
 
-f. ME = 1256.10
+f. ME = 821.78
 
-g. N Kg = 10,761
+g. N Kg = 12,791
 
-h. p Kg = 2,756
+h. p Kg = 1,821
 
-i. k Kg = 2930
+i. k Kg = 13138
 
-j. S kg = 1,020
+j. S kg = 1,512
 
-k. Total = 4,954,078
+k. Total = 6,298,085

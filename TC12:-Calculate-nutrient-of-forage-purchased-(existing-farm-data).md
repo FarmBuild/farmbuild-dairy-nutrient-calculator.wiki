@@ -19,63 +19,63 @@ _**Expected Result -**_
 
 1- Data loaded successfully
 
-2- "Pellets Calf" type selected with the following data:
+2- "Canola Hay" type selected with the following data:
 
-a. Amount purchased = 18.5
+a. Amount purchased = 54.6
 
 b. Basis = Dry Weight
 
-c. Amount purchased = 18.5
+c. Amount purchased = 54.6
 
-d. N % = 3.14
+d. N % = 2.88
 
-e. p % = 0.67
+e. p % = 0.33
 
-f. K % = 0.84
+f. K % = 2.29
 
-g. S % = 0.24
+g. S % = 0.57
 
-h. ME = 12.72
+h. ME = 9.06
 
-i. N Kg = 581
+i. N Kg = 1572
 
-j. p Kg = 124
+j. p Kg = 180
 
 k. k Kg = 155
 
-l. S kg = 52
+l. S kg = 311
 
-m. ME purchased = 235320
+m. ME purchased = 494676
 
 
 
-2- "Average concertrate" type selected with the following data:
+2- "Lucerne Hay" type selected with the following data:
 
-a. Amount purchased = 78.15
+a. Amount purchased = 84.14
 
 b. Basis = Dry Weight
 
-c. Amount purchased = 78.2
+c. Amount purchased = 84.14
 
-d. N % = 3.88
+d. N % = 3.34
 
-e. p % = 0.64
+e. p % = 0.38
 
-f. K % = 0.74
+f. K % = 2.03
 
-g. S % = 0.32
+g. S % = 0.29
 
-h. ME = 12.62
+h. ME = 9.54
 
-i. N Kg = 3034
+i. N Kg = 2809
 
-j. p Kg = 500
+j. p Kg = 320
 
-k. k Kg = 579
+k. k Kg = 1707
 
-l. S kg = 250
+l. S kg = 244
 
-m. ME purchased = 98688
+m. ME purchased = 802314
 
 
 

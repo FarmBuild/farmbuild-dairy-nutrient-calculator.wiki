@@ -20,30 +20,54 @@ _**Expected Result -**_
 1. Data loaded successfully
 
 2. "DAP" type selected with the following data:
+
 a. Amount purchased = 4
+
 b. Basis = Dry Weight
-- Amount purchased = 4.0
-- N % = 18
-- p % = 20
-- K % = 0
-- S % = 1.6
-- N Kg = 720
-- p Kg = 800
-- k Kg = 0
-- S kg = 64
+
+c. Amount purchased = 4.0
+
+d. N % = 18
+
+e. p % = 20
+
+f. K % = 0
+
+g. S % = 1.6
+
+h. N Kg = 720
+
+i. p Kg = 800
+
+j. k Kg = 0
+
+k. S kg = 64
+
 
 3. "Superphosphate (Super)" type selected with the following data:
-- Amount purchased = 13
-- Basis = Dry Weight
-- Amount purchased = 13.0
-- N % = 0
-- p % = 8.8
-- K % = 0
-- S % = 11
-- N Kg = 0
-- p Kg = 1144
-- k Kg = 0
-- S kg = 1430
+
+a. Amount purchased = 13
+
+b. Basis = Dry Weight
+
+c. Amount purchased = 13.0
+
+d. N % = 0
+
+e. p % = 8.8
+
+f. K % = 0
+
+g. S % = 11
+
+h. N Kg = 0
+
+i. p Kg = 1144
+
+j. k Kg = 0
+
+k. S kg = 1430
+
 
 4. "Urea" type selected with the following data:
 - Amount purchased = 11

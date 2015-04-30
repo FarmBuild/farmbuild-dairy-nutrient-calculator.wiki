@@ -17,9 +17,9 @@ Load data file
 
 _**Expected Result -**_
 
-1. Data loaded successfully
+1- Data loaded successfully
 
-2. "DAP" type selected with the following data:
+2- "DAP" type selected with the following data:
 
 a. Amount purchased = 4
 
@@ -44,7 +44,7 @@ j. k Kg = 0
 k. S kg = 64
 
 
-3. "Superphosphate (Super)" type selected with the following data:
+3- "Superphosphate (Super)" type selected with the following data:
 
 a. Amount purchased = 13
 
@@ -69,26 +69,47 @@ j. k Kg = 0
 k. S kg = 1430
 
 
-4. "Urea" type selected with the following data:
-- Amount purchased = 11
-- Basis = Dry Weight
-- Amount purchased = 11
-- N % = 46
-- p % = 0
-- K % = 0
-- S % = 0
-- N Kg = 5060
-- p Kg = 0
-- k Kg = 0
-- S kg = 0
+4- "Urea" type selected with the following data:
 
-5. Weighted Average:
-- Total = 28
-- N % = 20.64
-- p % = 6.94
-- K % = 0.00
-- S % = 5.34
-- N Kg = 5,780
-- p Kg = 1,944
-- k Kg = 0
-- S kg = 1,494
+a. Amount purchased = 11
+
+b. Basis = Dry Weight
+
+c. Amount purchased = 11
+
+d. N % = 46
+
+e. p % = 0
+
+f. K % = 0
+
+g. S % = 0
+
+h. N Kg = 5060
+
+i. p Kg = 0
+
+j. k Kg = 0
+
+k. S kg = 0
+
+
+5- Weighted Average:
+
+a. Total = 28
+
+b. N % = 20.64
+
+c. p % = 6.94
+
+d. K % = 0.00
+
+e. S % = 5.34
+
+f. N Kg = 5,780
+
+g. p Kg = 1,944
+
+h. k Kg = 0
+
+i. S kg = 1,494

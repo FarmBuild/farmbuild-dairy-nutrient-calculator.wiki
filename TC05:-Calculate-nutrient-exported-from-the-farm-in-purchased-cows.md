@@ -1,4 +1,4 @@
-**Summary:** Using FarmBuild Nutrient Calculator to calculate nutrient imported on to the farm in cows
+**Summary:** Using FarmBuild Nutrient Calculator to calculate nutrient for cows purchased on to the farm
 
 **Environment:** QA Test environment, Existing calculator environment
 
@@ -7,6 +7,7 @@
 **Pre-Condition:**
 
 Cow type data available
+
 Cow weight data available
 
 **Steps to Complete:**
@@ -23,12 +24,14 @@ _**Step 1-**_
 _**Expected Result:**_ 
 
 1- Cows Table should be updated with a new record that shows added cows
+
 * Type: Heavy adult cattle
 * Number of Cows: 2
 * Average weight (kg): 350
 * Total weight (kg): 1300
 
 2- Cows Table should be updated with a new record that shows added cows
+
 * Type: Average adult cattle
 * Number of Cows: 1
 * Average weight (kg): 500
@@ -51,6 +54,7 @@ _**Step 2-**_
 _**Expected Result:**_ 
 
 Table should be updated with new type
+
 1. Name: newType
 2. Weight: 100
 3. As the last record in table

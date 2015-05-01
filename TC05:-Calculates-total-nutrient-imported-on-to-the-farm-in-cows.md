@@ -6,6 +6,9 @@
 
 **Pre-Condition:**
 
+Cow type data available
+Cow weight data available
+
 **Steps to Complete:**
 
 _**Step 1-**_ 
@@ -108,10 +111,18 @@ API response is "undefined" and an error message is shown with a link to API con
 
 _**Step 6-**_ 
 
-1. Add new cow type
-2. Enter name = "Test" and Weight = -100 
-3. Hit "Add Type" button.
+1. Select "Heavy adult cattle" type and cows = -2
+2. Select "Average adult cattle" type and cows = -1
+3. Hit "Add Cow" button.
 
 _**Expected Result:**_ 
 
 API response is "undefined" and an error message is shown with a link to API containing rules.
+
+_**Step 7-**_ 
+
+Select the first cow type and remove
+
+_**Expected Result:**_ 
+
+Type = Heavy adult cattle successfully removed

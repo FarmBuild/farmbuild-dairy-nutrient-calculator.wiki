@@ -8,22 +8,32 @@
 
 **Steps to Complete:**
 
-_**Step 1-**_ Select "Heavy adult cattle" type from Type dropdown, enter 12 for Number of Cows and hit "Add Cow" button and then "Calculate nutrient" button
+_**Step 1-**_ 
+
+1. Select "Heavy adult cattle" type from Type dropdown, enter 2 for Number of Cows and hit "Add Cow" button and then "Calculate nutrient" button
+
+2. 1. Select "Average adult cattle" type from Type dropdown, enter 1 for Number of Cows and hit "Add Cow" button and then "Calculate nutrient" button
 
 _**Expected Result:**_ 
-Cows Table should be updated with a new record that shows added cows
+1- Cows Table should be updated with a new record that shows added cows
 * Type: Heavy adult cattle
-* Number of Cows: 12
-* Average weight (kg): 650
-* Total weight (kg): 7,800
+* Number of Cows: 2
+* Average weight (kg): 350
+* Total weight (kg): 1300
 
-summary should be updated with nutrient values
-* Number of Cows: 12
-* Total weight (Kg): 7,800,
-* Phosphorus (Kg): 56.16,
-* Potassium (Kg): 15.60,
-* Sulphur (Kg): 62.40,
-* Nitrogen (Kg): 218.40
+2- Cows Table should be updated with a new record that shows added cows
+* Type: Average adult cattle
+* Number of Cows: 1
+* Average weight (kg): 500
+* Total weight (kg): 500
+
+3- Summary should be updated with nutrient values
+* Number of Cows: 3
+* Total weight (Kg): 1800,
+* Phosphorus (Kg): 12.96,
+* Potassium (Kg): 3.60,
+* Sulphur (Kg): 14.40,
+* Nitrogen (Kg): 50.40
 
 
 _**Step 2-**_ Add new cow type, by providing name = Test and Weight = 100 and hitting "Add Type" button.

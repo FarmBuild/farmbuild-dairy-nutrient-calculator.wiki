@@ -24,6 +24,8 @@ _**Expected Result-**_
 
 6. ME (%) = 9.54
 
+7. Dry Matter (%) = 83.23
+
 _**Step 2 -**_
 Enter 1000 kg/year as Amount Purchased
 
@@ -31,15 +33,15 @@ _**Expected Result-**_
 
 1. Dry Amount Purchased = 832.3
 
-2. N (kg) = 27799
+2. N (kg) = 2809
 
-3. P (kg) = 3163
+3. P (kg) = 320
 
-4. K (kg) = 16896
+4. K (kg) = 1707
 
-5. S (kg) = 2414
+5. S (kg) = 244
 
-6. ME Purchased (kg) = 7940142
+6. ME Purchased (kg) = 9.54
 
 7. Weighted average: total = 1000
 
@@ -49,19 +51,19 @@ _**Expected Result-**_
 
 10. Weighted average: P (%) = 0.38
 
-11. Weighted average: K (%) = 2.03
+11. Weighted average: K (%) = 0.38
 
 12. Weighted average: S (%) = 0.29
 
 13. Weighted average: ME (%) = 946.25
 
-14. Weighted average: N (kg) = 27,799
+14. Weighted average: N (kg) = 27.80
 
-15. Weighted average: P (kg) = 3,163
+15. Weighted average: P (kg) = 3.16
 
-16. Weighted average: K (kg) = 16,896
+16. Weighted average: K (kg) = 16.90
 
-17. Weighted average: S (kg) = 2,414
+17. Weighted average: S (kg) = 2.41
 
 18. Weighted average: Total ME = 7,940,142
 

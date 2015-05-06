@@ -63,9 +63,9 @@ Table should be updated with new type
 _**Step 3-**_ 
 
 1. Add new cow type and Using new cow type for calculating nutrient
-2. Enters name = Test and Weight = 100 
+2. Enters name = newTest2 and Weight = 100 
 3. Hit "Add Type" button.
-4. Select the new "newTest" type from Type dropdown, 
+4. Select the new "newTest2" type from Type dropdown, 
 5. Enter 1 for Number of Cows 
 6. Hit "Add Cow" button
 7. Hit "Calculate nutrient" button.
@@ -74,24 +74,24 @@ _**Expected Result:**_
 
 1 - Table should be updated with new type:
 
-* name: Test
+* name: newTest2
 * weight: 100
 
 2 - As the last record in table and cows table should be updated with a new record that shows added cows
 
-* Type: Heavy adult cattle
+* Type: newType2
 * Number of Cows: 1
 * Average weight (kg): 100
 * Total weight (kg): 100
 
 3 - Summary updated with nutrient values
 
-* Number of Cows: 1
-* Total weight (Kg): 100
-* Phosphorus (Kg): 0.72
-* Potassium (Kg): 0.20
-* Sulphur (Kg): 0.80
-* Nitrogen (Kg): 2.80
+* Number of Cows: 4
+* Total weight (Kg): 1900
+* Phosphorus (Kg): 13.68
+* Potassium (Kg): 3.80
+* Sulphur (Kg): 15.20
+* Nitrogen (Kg): 53.20
 
 _**Step 4 -**_ 
 

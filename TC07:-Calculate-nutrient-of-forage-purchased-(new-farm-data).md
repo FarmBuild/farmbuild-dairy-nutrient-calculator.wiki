@@ -61,88 +61,67 @@ _**Step 3-**_ Select a Forage Type to be "Average crop", enter weight (1000), se
 
 _**Expected Result-**_
 
-1. Dry Matter Weight: 444.5
+1. Dry Matter Weight: 1,276.8
 
-2. weight: 1000
+2. weight: 2000
 
-3. Nitrogen In Kg: 13.29055
+3. Nitrogen In Kg: 41.09
 
-4. Nitrogen Percentage: 2.99
+4. Nitrogen Percentage: 3.22
 
-5. Potassium Percentage: 2.6800000000000004
+5. Potassium Percentage: 0.37
 
-6. Potassium In Kg: 11.912600000000001
+6. Potassium In Kg: 28.81
 
-7. Phosphorus In Kg: 1.5112999999999999
+7. Phosphorus In Kg: 4.67
 
-8. Phosphorus Percentage: 0.34
+8. Phosphorus Percentage: 0.37
 
-9. Sulphur In Kg: 2.2225
+9. Sulphur In Kg: 4.64
 
-10. Sulphur Percentage: 0.5
+10. Sulphur Percentage: 0.36
 
-11. ME In Kg: 43.338750000000005
+11. ME In Kg:  9.75
 
-12. ME Percentage: 9.75
+12. Total ME (MJ): 12,274.02
+
 
 _**Step 4-**_
 
-1. Add a new row
+1. Remove existing Type selections
 
-2. Select a Forage Type to be "Cereal silage"
+2. Add a new row
 
-3. Enter 200 kg/year as Amount Purchased
+3. Select a Forage Type to be "Cereal silage"
 
-4. Select "Dry Weight"
+4. Enter 200 kg/year as Amount Purchased
+
+5. Select "Dry Weight" 
+
+6. Calculate Nutrient
 
 
 _**Expected Result-**_
 
-1. Amount Purchased = 200.0
+1. Total Dry Matter weight (Kg): 200
 
 2. N (%) = 2.02
 
 3. P (%) = 0.35
 
-4. K (%) = 2.02 
+4. K (%) = 0.35 
 
 5. S (%) = 0.17
 
-6. ME (%) = 9.14
+6. N (kg) = 4.04
 
-7. N (kg) = 4040
+7. P (kg) = 0.70
 
-8. P (kg) = 700
+8. K (kg) = 4.04
 
-9. K (kg) = 4040
+9. S (kg) = 0.34
 
-10. S (kg) = 340
-
-11. ME Purchased (kg) = 1828000
-
-12. Weighted average: total = 1200
-
-13. Weighted average: amount purchased = 1,032.30
-
-14. Weighted average: N (%) = 3.08
-
-15. Weighted average: P (%) = 0.37
-
-16. Weighted average: K (%) = 2.03
-
-17. Weighted average: S (%) = 0.27
-
-18. Weighted average: ME (%) = 946.25
-
-19. Weighted average: N (kg) = 31,839
-
-20. Weighted average: P (kg) = 3,863
-
-21. Weighted average: K (kg) = 20,936
-
-22. Weighted average: S (kg) = 2,754
-
-23. Weighted average: Total ME = 9,768,142
+10. Total Metabolisable Energy (MJ): 1,828.00
 
 
 _**Step 5-**_ Enter "ABC" as Amount Purchased

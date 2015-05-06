@@ -27,46 +27,35 @@ _**Expected Result-**_
 7. Dry Matter (%) = 83.23
 
 _**Step 2 -**_
-Enter 1000 kg/year as Amount Purchased
+Enter 1000 kg/year as Amount Purchased and "Calculate Nutrient"
 
 _**Expected Result-**_
 
 1. Dry Amount Purchased = 832.3
 
-2. N (kg) = 2809
+2. Total = 1000
 
-3. P (kg) = 320
+3. Total Dry Matter weight = 832.30
 
-4. K (kg) = 1707
+4. N (%) = 3.34
 
-5. S (kg) = 244
+5. P (%) = 0.38
 
-6. ME Purchased (kg) = 9.54
+6. K (%) = 0.38
 
-7. Weighted average: total = 1000
+7. S (%) = 0.29
 
-8. Weighted average: amount purchased = 832.30
+8. ME (%) = 946.25
 
-9. Weighted average: N (%) = 3.34
+9. N (kg) = 27.80
 
-10. Weighted average: P (%) = 0.38
+10. P (kg) = 3.16
 
-11. Weighted average: K (%) = 0.38
+11. K (kg) = 16.90
 
-12. Weighted average: S (%) = 0.29
+12. S (kg) = 2.41
 
-13. Weighted average: ME (%) = 946.25
-
-14. Weighted average: N (kg) = 27.80
-
-15. Weighted average: P (kg) = 3.16
-
-16. Weighted average: K (kg) = 16.90
-
-17. Weighted average: S (kg) = 2.41
-
-18. Weighted average: Total ME = 7,940,142
-
+13. Total ME = 7,940.14
 
 _**Step 3-**_ Select a Forage Type to be "Average crop", enter weight (1000), select wet and hit calculate.
 

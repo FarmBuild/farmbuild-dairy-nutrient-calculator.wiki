@@ -23,48 +23,35 @@ _**Expected Result-**_
 
 5. S (%) = 0.15
 
-6. ME (%) = 12.33
 
 _**Step 2 -**_
-Enter 1000 kg/year as Amount Purchased
+
+Enter 1000 kg/year as Amount Purchased. Select "Calculate Nutrient"
+
 
 _**Expected Result-**_
 
-1. Wet Amount Purchased = 1000
+1. Total Dry Matter weight (Kg): 897.5
 
-2. N (kg) = 20500
+2. N (kg) = 18.40
 
-3. P (kg) = 3700
+3. P (kg) = 0.37
 
-4. K (kg) = 5400
+4. K (kg) = 4.85
 
-5. S (kg) = 1500
+5. S (kg) = 0.15
 
-6. ME Purchased (kg) = 12330000
+9. N (%) = 2.05
 
-7. Weighted average: total = 1000
+10. P (%) = 0.37
 
-8. Weighted average: amount purchased = 1000
+11. K (%) = 0.54
 
-9. Weighted average: N (%) = 2.05
+12. S (%) = 0.15
 
-10. Weighted average: P (%) = 0.37
+13. ME (%) = 1233.0
 
-11. Weighted average: K (%) = 0.54
-
-12. Weighted average: S (%) = 0.15
-
-13. Weighted average: ME (%) = 1233.0
-
-14. Weighted average: N (kg) = 20500
-
-15. Weighted average: P (kg) = 3700
-
-16. Weighted average: K (kg) = 5400
-
-17. Weighted average: S (kg) = 1500
-
-18. Weighted average: Total ME = 12,330,000
+14. ME = 12,330,000
 
 
 _**Step 3-**_ Select a Concentrates Type to be "Average Concentrate", enter weight (1000), select wet and hit calculate.

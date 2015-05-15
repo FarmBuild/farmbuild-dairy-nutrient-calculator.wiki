@@ -1,4 +1,4 @@
-_**Summary: **_
+_**Summary:**_
 
 Using FarmBuild Nutrient Calculator calculate the nutrient of legume values entered
 
@@ -10,11 +10,15 @@ _**Description:**_
 
 Enter input values 'Farm Build Nutrient Calculator > legumes' and verify the summary calculations
 
-Pre-Condition: New data load
+_**Pre-Condition**_: 
 
-Steps to Complete:
+New data load
 
-Step 1- Enter the following values into the input fields:
+_**Steps to Complete:**_
+
+_**Step 1-**_ 
+
+Enter the following values into the input fields:
 
 a. Milk Sold Per Year (Litre) = 1,751,317
 
@@ -26,16 +30,16 @@ d. Forage Metabolisable Energy (MJ) = 6,298,085
 
 e. Milking Area (ha) = 70.39
 
-f. Legume (%) = 
+f. Legume (%) = 3.5
 
-g. Milk Protein (Kg) =
+g. Milk Protein (Kg) = 59,895.04
 
 h. Number Of Milking Cows = 228
 
 i. Average Cow Weight (Kg) = 550
 
-j. Concentrate Metabolisable Energy (MJ)
+j. Concentrate Metabolisable Energy (MJ) = 4,954,078
 
-k. Nitrogen From Fertiliser (Kg)
+k. Nitrogen From Fertiliser (Kg) = 1,494
 
-l. Utilisation Factor
+l. Utilisation Factor = Average

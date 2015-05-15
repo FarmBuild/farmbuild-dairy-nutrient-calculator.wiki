@@ -77,3 +77,6 @@ n. Utilisation Factor: 75.00
 o. Available Nitrogen From Legumes (Kg/ha): 14.33
 
 p. Legume (Kg/ha): 408.86
+
+Step 3:
+

@@ -21,16 +21,22 @@ _**Expected Result -**_
 
 2- Legume data is successfully displayed:
 
-a. Whole farm average legume percentage (%) = 3.5
+a. Milk Sold Per Year (Litre) = 1,751,317.00
 
-b. Utilsed pasture in relation to grown pasture = Average, 75
+b. Milk Fat (Kg) = 74,080.71
 
-c. You have grown (kg DM/ha) = 11,682
+c. Number Of Milking Days =
 
-d. Based on your production and imported feed you have consumed: Kg DM/ha = 8,761
+e. Whole farm average legume percentage (%) = 3.5
 
-e. Average amount of applied N/ha = 82
+f. Utilsed pasture in relation to grown pasture = Average, 75
 
-f. Available N/ha originating from legume(s) = 13
+g. You have grown (kg DM/ha) = 11,682
 
-g. Total average N/ha available to pastures = 96
+h. Based on your production and imported feed you have consumed: Kg DM/ha = 8,761
+
+i. Average amount of applied N/ha = 82
+
+j. Available N/ha originating from legume(s) = 13
+
+k. Total average N/ha available to pastures = 96

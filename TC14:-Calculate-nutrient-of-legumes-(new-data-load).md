@@ -20,26 +20,26 @@ _**Step 1-**_
 
 Enter the following values into the input fields:
 
-a. Milk Sold Per Year (Litre) = 1,751,317
+a. Milk Sold Per Year (Litre) = 1751317
 
-b. Milk Fat (Kg) = 74,080.71
+b. Milk Fat (Kg) = 74080.71
 
 c. Number Of Milking Days=  365
 
-d. Forage Metabolisable Energy (MJ) = 6,298,085
+d. Forage Metabolisable Energy (MJ) = 6298085
 
 e. Milking Area (ha) = 70.39
 
 f. Legume (%) = 3.5
 
-g. Milk Protein (Kg) = 59,895.04
+g. Milk Protein (Kg) = 59895.04
 
 h. Number Of Milking Cows = 228
 
 i. Average Cow Weight (Kg) = 550
 
-j. Concentrate Metabolisable Energy (MJ) = 4,954,078
+j. Concentrate Metabolisable Energy (MJ) = 4954078
 
-k. Nitrogen From Fertiliser (Kg) = 1,494
+k. Nitrogen From Fertiliser (Kg) = 1494
 
 l. Utilisation Factor = Average

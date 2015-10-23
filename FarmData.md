@@ -1,3 +1,11 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [`nutrientCalculator` data structure](#nutrientcalculator-data-structure)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 This page is describing Dairy Nutrient Calculator block in FarmData, to learn about FarmData itself visit [FarmData project wiki](https://github.com/FarmBuild/farmbuild-farmdata/wiki).
 
 Dairy Nutrient Calculator add `nutrientCalculator` block at the root of FarmData. This block will be used to store calculated nutrient values.

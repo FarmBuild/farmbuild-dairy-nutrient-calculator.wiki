@@ -1,3 +1,13 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Farm Build Whole Farm Dairy Nutrient Calculator](#farm-build-whole-farm-dairy-nutrient-calculator)
+- [What is a nutrient balance calculator?](#what-is-a-nutrient-balance-calculator)
+- [Farm Build Whole Farm Dairy Nutrient Calculator Sources](#farm-build-whole-farm-dairy-nutrient-calculator-sources)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 #Farm Build Whole Farm Dairy Nutrient Calculator
 
 This is the ‘Whole farm Dairy Nutrient Calculator’ module of farmbuild javaScript library.
